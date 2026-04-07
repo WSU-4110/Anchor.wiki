@@ -13,12 +13,12 @@
 ## Sprint-3
 - [ ] Db connection and query functions for Map 
 - [ ] Saved post feature and display in main feed for personal users 
-- [ ] Search and filter real db business names 
-- [ ] Add convex functionality to add business names to table 
-- [ ] follow/unfollow implementation
+- [x] Search and filter real db business names 
+- [x] Add convex functionality to add business names to table 
+- [x] follow/unfollow implementation
 - [ ] Once we can follow / unfollow we can share the business's location on the map
-- [ ] For business set-up, besides the business name, we also need to include location / remote option
-- [ ] Display public business profile, will ability to follow and view posts
+- [x] For business set-up, besides the business name, we also need to include location / remote option
+- [x] Display public business profile, will ability to follow and view posts
 - [ ] Unit testing at 80% 
-- [ ] User friendly error handling 
+- [x] User friendly error handling 
 
