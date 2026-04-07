@@ -1,4 +1,4 @@
-## Spring 1 Retro
+## Sprint 1 Retro
 
 ### Attended: Alessandro Bongiorno, Isaac Lopez, Trevor Lee
 
